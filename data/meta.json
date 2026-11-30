@@ -1,0 +1,17 @@
+{
+ "fetchedAt": "2026-12-01 04:42:19+0800",
+ "cli": "/Users/chenhaowei/Library/Application Support/DoubaoWork/Default/connector_runtime/artifacts/dreamina-canvas",
+ "modelCounts": {
+  "image": 11,
+  "video": 14,
+  "audio": 7
+ },
+ "voiceCounts": {
+  "legacy_tts": 142,
+  "minimax_speech_2.6_hd": 143,
+  "minimax_speech_2.6_turbo": 143,
+  "minimax_speech_2.8_hd": 143,
+  "minimax_speech_2.8_turbo": 143,
+  "seed_audio_v1": 143
+ }
+}
