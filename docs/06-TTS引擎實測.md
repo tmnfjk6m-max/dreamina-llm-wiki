@@ -16,34 +16,21 @@
 
 ## 二、量測
 
-| 條目 | 引擎 | 時長 | 字/秒 | 均響 | 峰值 | 格式 |
-|---|---|---|---|---|---|---|
-| nv_L | legacy_tts | 8.72s | 2.18 | -18.5 dB | -1.0 dB | 44.1k 立體 |
-| nv_28h | MiniMax 2.8 HD | 7.99s | 2.38 | -21.8 dB | -4.2 dB | 44.1k 立體 |
-| nv_28t | MiniMax 2.8 Turbo | 9.61s | 1.98 | -23.0 dB | -4.2 dB | 44.1k 立體 |
-| nv_26t | MiniMax 2.6 Turbo | 7.81s | 2.43 | -22.3 dB | -4.2 dB | 44.1k 立體 |
-| nan_L | legacy_tts | 7.00s | 2.71 | -15.6 dB | -0.8 dB | **24k 單聲道** |
-| nan_28h | MiniMax 2.8 HD | 6.97s | 2.72 | -19.7 dB | -4.2 dB | 44.1k 立體 |
-| nan_28t | MiniMax 2.8 Turbo | 7.42s | 2.56 | -20.3 dB | -3.7 dB | 44.1k 立體 |
-| nan_26t | MiniMax 2.6 Turbo | 6.97s | 2.72 | -20.3 dB | -4.2 dB | 44.1k 立體 |
+| 條目 | 引擎 | 時長 | 字/秒 | 均響 | 峰值 | 格式 | 試聽 |
+|---|---|---|---|---|---|---|---|
+| nv_L | legacy_tts | 8.72s | 2.18 | -18.5 dB | -1.0 dB | 44.1k 立體 | <audio controls preload="none" style="width:120px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nv_L.mp3"></audio> |
+| nv_28h | MiniMax 2.8 HD | 7.99s | 2.38 | -21.8 dB | -4.2 dB | 44.1k 立體 | <audio controls preload="none" style="width:120px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nv_28h.mp3"></audio> |
+| nv_28t | MiniMax 2.8 Turbo | 9.61s | 1.98 | -23.0 dB | -4.2 dB | 44.1k 立體 | <audio controls preload="none" style="width:120px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nv_28t.mp3"></audio> |
+| nv_26t | MiniMax 2.6 Turbo | 7.81s | 2.43 | -22.3 dB | -4.2 dB | 44.1k 立體 | <audio controls preload="none" style="width:120px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nv_26t.mp3"></audio> |
+| nan_L | legacy_tts | 7.00s | 2.71 | -15.6 dB | -0.8 dB | **24k 單聲道** | <audio controls preload="none" style="width:120px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nan_L.mp3"></audio> |
+| nan_28h | MiniMax 2.8 HD | 6.97s | 2.72 | -19.7 dB | -4.2 dB | 44.1k 立體 | <audio controls preload="none" style="width:120px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nan_28h.mp3"></audio> |
+| nan_28t | MiniMax 2.8 Turbo | 7.42s | 2.56 | -20.3 dB | -3.7 dB | 44.1k 立體 | <audio controls preload="none" style="width:120px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nan_28t.mp3"></audio> |
+| nan_26t | MiniMax 2.6 Turbo | 6.97s | 2.72 | -20.3 dB | -4.2 dB | 44.1k 立體 | <audio controls preload="none" style="width:120px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nan_26t.mp3"></audio> |
 
 字/秒＝19 ÷ 時長，含兩處停頓，故偏低；長稿之值會高於此。
 
-### 播放器（對應上表，女聲四條）
+「試聽」列嵌於表內，取 jsDelivr 絕對位址，Obsidian 與 Pages 皆可直點即播；GitHub 網頁版會剥去 `<audio>`，該格留空，改開[在線試聽頁](https://tmnfjk6m-max.github.io/dreamina-llm-wiki/)。
 
-<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nv_L</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nv_L.mp3"></audio>
-<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nv_28h</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nv_28h.mp3"></audio>
-<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nv_28t</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nv_28t.mp3"></audio>
-<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nv_26t</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nv_26t.mp3"></audio>
-
-### 播放器（對應上表，男聲四條）
-
-<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nan_L</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nan_L.mp3"></audio>
-<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nan_28h</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nan_28h.mp3"></audio>
-<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nan_28t</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nan_28t.mp3"></audio>
-<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nan_26t</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nan_26t.mp3"></audio>
-
-> 若閱讀器不渲染 `<audio>`（如 GitHub 網頁版），改開 [在線試聽頁](https://tmnfjk6m-max.github.io/dreamina-llm-wiki/) 或取 CDN 直連下載。
 
 
 ## 三、五點判讀
