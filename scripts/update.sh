@@ -20,6 +20,16 @@ LOG="$LOG_DIR/update.log"
   else
     echo "NO CHANGE"
   fi
+
+  # 若本機 Obsidian vault 內有同步副本，一併拉取
+  VAULT_COPY="${VAULT_COPY:-$HOME/Documents/Obsidian Vault/即夢 LLM Wiki}"
+  if [[ -d "$VAULT_COPY/.git" ]]; then
+    if git -C "$VAULT_COPY" pull -q --rebase; then
+      echo "VAULT SYNCED $(date '+%Y-%m-%d %H:%M:%S')"
+    else
+      echo "VAULT PULL FAILED $(date '+%Y-%m-%d %H:%M:%S')"
+    fi
+  fi
   echo "===== done"
 } >>"$LOG" 2>&1
 
