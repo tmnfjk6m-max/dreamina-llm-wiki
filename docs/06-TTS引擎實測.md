@@ -29,6 +29,23 @@
 
 字/秒＝19 ÷ 時長，含兩處停頓，故偏低；長稿之值會高於此。
 
+### 播放器（對應上表，女聲四條）
+
+<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nv_L</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nv_L.mp3"></audio>
+<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nv_28h</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nv_28h.mp3"></audio>
+<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nv_28t</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nv_28t.mp3"></audio>
+<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nv_26t</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nv_26t.mp3"></audio>
+
+### 播放器（對應上表，男聲四條）
+
+<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nan_L</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nan_L.mp3"></audio>
+<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nan_28h</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nan_28h.mp3"></audio>
+<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nan_28t</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nan_28t.mp3"></audio>
+<span style="display:inline-block;margin:0 10px 8px 0;font-size:13px;color:#888">nan_26t</span><audio controls preload="none" style="width:150px;vertical-align:middle" src="https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nan_26t.mp3"></audio>
+
+> 若閱讀器不渲染 `<audio>`（如 GitHub 網頁版），改開 [在線試聽頁](https://tmnfjk6m-max.github.io/dreamina-llm-wiki/) 或取 CDN 直連下載。
+
+
 ## 三、五點判讀
 
 1. **語速由引擎定，不由音色定**。女聲四檔自 7.81 至 9.61 秒，差 1.80 秒（一成七）。同稿同人，只換引擎，斷句節奏即變。配畫面者須逐檔試時長，不可套用。
