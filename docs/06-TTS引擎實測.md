@@ -79,11 +79,14 @@ python3 scripts/tts_probe.py \
 - 二次擇優：同句生三條，看同一引擎的穩定性。
 - `seed_audio_v1` 參考音頻：可否以自身錄音定音色。
 
-## 八、本地試聽
+## 八、試聽
 
-音檔不隨倉發布，然本機已留副本，置 Obsidian 庫根 `audio/`，並附逐條播放器頁：
+八條音檔已隨倉發布，置 `audio/`，可直接播或下載：
 
-- 試聽頁：`音色試音_男女四引擎_1201.md`（八條，每條一播放器，標時長、字速、響度、格式）
-- 音檔：`audio/nv_L.mp3`、`nv_28h.mp3`、`nv_28t.mp3`、`nv_26t.mp3`、`nan_L.mp3`、`nan_28h.mp3`、`nan_28t.mp3`、`nan_26t.mp3`
+- 在線試聽頁（GitHub Pages，含八個播放器）：<https://tmnfjk6m-max.github.io/dreamina-llm-wiki/>
+- 音檔直連（jsDelivr CDN，換檔名即得各條）：<https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nv_L.mp3>
+- 檔名：`nv_L`、`nv_28h`、`nv_28t`、`nv_26t`、`nan_L`、`nan_28h`、`nan_28t`、`nan_26t`
 
 命名法：`nv_` 為女聲（甜妹），`nan_` 為男聲（台灣男生）；尾碼 `L` 為 legacy、`28h`／`28t` 為 2.8 HD／Turbo、`26t` 為 2.6 Turbo。
+
+音檔由即夢依上列音色生成，僅作引擎對照研究；音色屬平台資產，不得抽取、轉售或宣稱自有。

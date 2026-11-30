@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>即夢音色試聽｜同一句話，四個引擎</title>
+<style>
+  :root{--bg:#0f1115;--fg:#e8eaed;--mut:#9aa0a6;--card:#181b21;--line:#2a2e36;--acc:#6ea8fe;}
+  @media (prefers-color-scheme: light){
+    :root{--bg:#fafafa;--fg:#1a1a1a;--mut:#5f6368;--card:#fff;--line:#e3e5e8;--acc:#1a73e8;}
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:40px 20px 80px;background:var(--bg);color:var(--fg);
+       font:16px/1.7 -apple-system,"PingFang TC","Noto Sans TC",system-ui,sans-serif}
+  .wrap{max-width:760px;margin:0 auto}
+  h1{font-size:26px;line-height:1.35;margin:0 0 8px}
+  .lead{color:var(--mut);margin:0 0 6px}
+  .script{background:var(--card);border:1px solid var(--line);border-radius:10px;
+          padding:12px 14px;margin:18px 0 28px;font-size:15px}
+  h2{font-size:18px;margin:36px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+        padding:14px 16px;margin:12px 0}
+  .card h3{margin:0 0 4px;font-size:16px}
+  .card h3 span{color:var(--mut);font-weight:400;font-size:14px}
+  .meta{color:var(--mut);font-size:13.5px;margin:0 0 10px}
+  .warn{color:#e8710a;font-weight:600}
+  audio{width:100%;height:34px}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:14px 0}
+  th,td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left}
+  th{color:var(--mut);font-weight:500}
+  .foot{color:var(--mut);font-size:13.5px;margin-top:36px;line-height:1.8}
+  a{color:var(--acc)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>即夢音色試聽：同一句話，四個引擎</h1>
+  <p class="lead">同稿、同音色、四引擎各一條。<a href="https://github.com/tmnfjk6m-max/dreamina-llm-wiki">回倉庫</a>　·　<a href="https://github.com/tmnfjk6m-max/dreamina-llm-wiki/blob/main/docs/06-TTS%E5%BC%95%E6%93%8E%E5%AF%A6%E6%B8%AC.md">實測報告</a></p>
+
+  <p class="script">文稿：「這一步做錯，整條片就白拍。記住：先量唇寬，再開口。」（去標點十九字）</p>
+
+  <h2>女聲｜台灣腔甜妹 7595862579407229467</h2>
+
+  <div class="card">
+    <h3>1　nv_L <span>legacy_tts</span></h3>
+    <p class="meta">8.72s｜2.18 字/秒｜-18.5 dB｜44.1k 立體</p>
+    <audio controls preload="none" src="audio/nv_L.mp3"></audio>
+  </div>
+
+  <div class="card">
+    <h3>2　nv_28h <span>MiniMax 2.8 HD</span></h3>
+    <p class="meta">7.99s｜2.38 字/秒｜-21.8 dB｜44.1k 立體</p>
+    <audio controls preload="none" src="audio/nv_28h.mp3"></audio>
+  </div>
+
+  <div class="card">
+    <h3>3　nv_28t <span>MiniMax 2.8 Turbo</span></h3>
+    <p class="meta">9.61s｜1.98 字/秒｜-23.0 dB｜44.1k 立體｜四檔中最慢</p>
+    <audio controls preload="none" src="audio/nv_28t.mp3"></audio>
+  </div>
+
+  <div class="card">
+    <h3>4　nv_26t <span>MiniMax 2.6 Turbo</span></h3>
+    <p class="meta">7.81s｜2.43 字/秒｜-22.3 dB｜44.1k 立體｜四檔中最快</p>
+    <audio controls preload="none" src="audio/nv_26t.mp3"></audio>
+  </div>
+
+  <h2>男聲｜台灣男生 7595861814085161523</h2>
+
+  <div class="card">
+    <h3>5　nan_L <span>legacy_tts</span></h3>
+    <p class="meta">7.00s｜2.71 字/秒｜-15.6 dB｜<span class="warn">24k 單聲道</span>｜音質降級，勿上片</p>
+    <audio controls preload="none" src="audio/nan_L.mp3"></audio>
+  </div>
+
+  <div class="card">
+    <h3>6　nan_28h <span>MiniMax 2.8 HD</span></h3>
+    <p class="meta">6.97s｜2.72 字/秒｜-19.7 dB｜44.1k 立體｜男聲建議主選</p>
+    <audio controls preload="none" src="audio/nan_28h.mp3"></audio>
+  </div>
+
+  <div class="card">
+    <h3>7　nan_28t <span>MiniMax 2.8 Turbo</span></h3>
+    <p class="meta">7.42s｜2.56 字/秒｜-20.3 dB｜44.1k 立體</p>
+    <audio controls preload="none" src="audio/nan_28t.mp3"></audio>
+  </div>
+
+  <div class="card">
+    <h3>8　nan_26t <span>MiniMax 2.6 Turbo</span></h3>
+    <p class="meta">6.97s｜2.72 字/秒｜-20.3 dB｜44.1k 立體｜與 6 時長同至毫秒，md5 不同</p>
+    <audio controls preload="none" src="audio/nan_26t.mp3"></audio>
+  </div>
+
+  <h2>對照</h2>
+  <table>
+    <thead><tr><th>#</th><th>條目</th><th>引擎</th><th>時長</th><th>字/秒</th><th>均響</th><th>格式</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>nv_L</td><td>legacy_tts</td><td>8.72s</td><td>2.18</td><td>-18.5</td><td>44.1k 立體</td></tr>
+      <tr><td>2</td><td>nv_28h</td><td>2.8 HD</td><td>7.99s</td><td>2.38</td><td>-21.8</td><td>44.1k 立體</td></tr>
+      <tr><td>3</td><td>nv_28t</td><td>2.8 Turbo</td><td>9.61s</td><td>1.98</td><td>-23.0</td><td>44.1k 立體</td></tr>
+      <tr><td>4</td><td>nv_26t</td><td>2.6 Turbo</td><td>7.81s</td><td>2.43</td><td>-22.3</td><td>44.1k 立體</td></tr>
+      <tr><td>5</td><td>nan_L</td><td>legacy_tts</td><td>7.00s</td><td>2.71</td><td>-15.6</td><td>24k 單聲道</td></tr>
+      <tr><td>6</td><td>nan_28h</td><td>2.8 HD</td><td>6.97s</td><td>2.72</td><td>-19.7</td><td>44.1k 立體</td></tr>
+      <tr><td>7</td><td>nan_28t</td><td>2.8 Turbo</td><td>7.42s</td><td>2.56</td><td>-20.3</td><td>44.1k 立體</td></tr>
+      <tr><td>8</td><td>nan_26t</td><td>2.6 Turbo</td><td>6.97s</td><td>2.72</td><td>-20.3</td><td>44.1k 立體</td></tr>
+    </tbody>
+  </table>
+
+  <h2>四點</h2>
+  <p>· 語速由引擎定，不由音色定：女聲四檔差 1.80 秒。<br>
+     · 男聲勿走 legacy：24k 單聲道，一上片即露。<br>
+     · 響度差 3 至 4 dB：換引擎須重設增益。<br>
+     · 五字/秒不可硬拉：此稿需 atempo 2.0 至 2.5，必破音；應改稿短句密排。</p>
+
+  <p class="foot">
+    音檔由即夢（Dreamina）依上列音色生成，僅作引擎對照研究之用；音色為平台資產，不得抽取、轉售或宣稱自有。<br>
+    直連：<code>https://cdn.jsdelivr.net/gh/tmnfjk6m-max/dreamina-llm-wiki@main/audio/nv_L.mp3</code>（換檔名即得各條）<br>
+    授權：本頁與數據 MIT；音檔另行標註如上。
+  </p>
+</div>
+</body>
+</html>
