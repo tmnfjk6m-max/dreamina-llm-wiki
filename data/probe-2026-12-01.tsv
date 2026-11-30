@@ -1,0 +1,9 @@
+tag	model	duration	sample_rate	channels	mean_db	peak_db	chars	cps	voice_id
+nv_L	legacy_tts	8.72	44100	2	-18.5	-1.0	19	2.18	7595862579407229467
+nv_28h	minimax_speech_2.8_hd	7.99	44100	2	-21.8	-4.2	19	2.38	7595862579407229467
+nv_28t	minimax_speech_2.8_turbo	9.61	44100	2	-23.0	-4.2	19	1.98	7595862579407229467
+nv_26t	minimax_speech_2.6_turbo	7.81	44100	2	-22.3	-4.2	19	2.43	7595862579407229467
+nan_L	legacy_tts	7.00	24000	1	-15.6	-0.8	19	2.71	7595861814085161523
+nan_28h	minimax_speech_2.8_hd	6.97	44100	2	-19.7	-4.2	19	2.72	7595861814085161523
+nan_28t	minimax_speech_2.8_turbo	7.42	44100	2	-20.3	-3.7	19	2.56	7595861814085161523
+nan_26t	minimax_speech_2.6_turbo	6.97	44100	2	-20.3	-4.2	19	2.72	7595861814085161523
