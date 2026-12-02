@@ -2564,6 +2564,7 @@
        "flag": "--resolution",
        "required": true,
        "values": [
+        "480p",
         "720p"
        ],
        "defaultValue": "720p"
@@ -2595,6 +2596,7 @@
      },
      "vipRequired": false,
      "vipResolutions": [
+      "480p",
       "720p"
      ]
     },
@@ -2624,6 +2626,7 @@
        "flag": "--resolution",
        "required": true,
        "values": [
+        "480p",
         "720p"
        ],
        "defaultValue": "720p"
@@ -2655,6 +2658,7 @@
      },
      "vipRequired": false,
      "vipResolutions": [
+      "480p",
       "720p"
      ]
     },
@@ -2684,6 +2688,7 @@
        "flag": "--resolution",
        "required": true,
        "values": [
+        "480p",
         "720p"
        ],
        "defaultValue": "720p"
@@ -2729,6 +2734,7 @@
      },
      "vipRequired": false,
      "vipResolutions": [
+      "480p",
       "720p"
      ]
     },
@@ -2758,6 +2764,7 @@
        "flag": "--resolution",
        "required": true,
        "values": [
+        "480p",
         "720p"
        ],
        "defaultValue": "720p"
@@ -2783,6 +2790,7 @@
      },
      "vipRequired": false,
      "vipResolutions": [
+      "480p",
       "720p"
      ]
     }
@@ -2822,6 +2830,7 @@
        "flag": "--resolution",
        "required": true,
        "values": [
+        "480p",
         "720p"
        ],
        "defaultValue": "720p"
@@ -2853,6 +2862,7 @@
      },
      "vipRequired": false,
      "vipResolutions": [
+      "480p",
       "720p"
      ]
     },
@@ -2882,6 +2892,7 @@
        "flag": "--resolution",
        "required": true,
        "values": [
+        "480p",
         "720p"
        ],
        "defaultValue": "720p"
@@ -2913,6 +2924,7 @@
      },
      "vipRequired": false,
      "vipResolutions": [
+      "480p",
       "720p"
      ]
     },
@@ -2942,6 +2954,7 @@
        "flag": "--resolution",
        "required": true,
        "values": [
+        "480p",
         "720p"
        ],
        "defaultValue": "720p"
@@ -2987,6 +3000,7 @@
      },
      "vipRequired": false,
      "vipResolutions": [
+      "480p",
       "720p"
      ]
     },
@@ -3016,6 +3030,7 @@
        "flag": "--resolution",
        "required": true,
        "values": [
+        "480p",
         "720p"
        ],
        "defaultValue": "720p"
@@ -3041,6 +3056,7 @@
      },
      "vipRequired": false,
      "vipResolutions": [
+      "480p",
       "720p"
      ]
     }
@@ -3080,6 +3096,7 @@
        "flag": "--resolution",
        "required": true,
        "values": [
+        "480p",
         "720p",
         "1080p",
         "4k"
@@ -3113,6 +3130,7 @@
      },
      "vipRequired": false,
      "vipResolutions": [
+      "480p",
       "720p",
       "1080p",
       "4k"
@@ -3144,6 +3162,7 @@
        "flag": "--resolution",
        "required": true,
        "values": [
+        "480p",
         "720p",
         "1080p",
         "4k"
@@ -3177,6 +3196,7 @@
      },
      "vipRequired": false,
      "vipResolutions": [
+      "480p",
       "720p",
       "1080p",
       "4k"
@@ -3208,6 +3228,7 @@
        "flag": "--resolution",
        "required": true,
        "values": [
+        "480p",
         "720p",
         "1080p",
         "4k"
@@ -3255,6 +3276,7 @@
      },
      "vipRequired": false,
      "vipResolutions": [
+      "480p",
       "720p",
       "1080p",
       "4k"
@@ -3286,6 +3308,7 @@
        "flag": "--resolution",
        "required": true,
        "values": [
+        "480p",
         "720p",
         "1080p",
         "4k"
@@ -3313,6 +3336,7 @@
      },
      "vipRequired": false,
      "vipResolutions": [
+      "480p",
       "720p",
       "1080p",
       "4k"
@@ -5014,6 +5038,97 @@
       ]
      },
      "vipRequired": true
+    }
+   ]
+  },
+  {
+   "type": "audio",
+   "model": "seed_audio_v1_5",
+   "displayName": "Seed Audio 1.5",
+   "modes": [
+    {
+     "scenario": "omni-dubbing",
+     "name": "tts",
+     "flags": [
+      {
+       "flag": "--scenario",
+       "required": true,
+       "values": [
+        "omni-dubbing"
+       ]
+      },
+      {
+       "flag": "--voice-id",
+       "required": false
+      },
+      {
+       "flag": "--prompt",
+       "required": true,
+       "minLength": 1,
+       "maxLength": 10000
+      }
+     ],
+     "references": {
+      "min": 0,
+      "max": 7,
+      "types": [
+       {
+        "mediaType": "image",
+        "min": 0,
+        "max": 1
+       },
+       {
+        "mediaType": "audio",
+        "min": 0,
+        "max": 6
+       },
+       {
+        "mediaType": "video",
+        "min": 0,
+        "max": 1
+       }
+      ],
+      "mutuallyExclusiveTypeGroups": [
+       [
+        "image",
+        "audio"
+       ],
+       [
+        "image",
+        "video"
+       ]
+      ]
+     },
+     "vipRequired": false
+    },
+    {
+     "scenario": "text-reading",
+     "name": "tts",
+     "flags": [
+      {
+       "flag": "--scenario",
+       "required": true,
+       "values": [
+        "text-reading"
+       ]
+      },
+      {
+       "flag": "--voice-id",
+       "required": true
+      },
+      {
+       "flag": "--prompt",
+       "required": true,
+       "minLength": 1,
+       "maxLength": 300
+      }
+     ],
+     "references": {
+      "min": 0,
+      "max": 0,
+      "types": []
+     },
+     "vipRequired": false
     }
    ]
   },

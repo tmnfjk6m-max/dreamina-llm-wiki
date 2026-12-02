@@ -38,18 +38,18 @@ video	HappyHorse 1.0	happyhorse_1.0	t2v	`--prompt`≤2500字；`--ratio`=16:9/9:
 video	HappyHorse 1.1	happyhorse_1.1	first_last_frame	`--prompt`?≤2500字；`--ratio`=16:9/9:16/1:1/4:3/3:4/4:5…；`--resolution`=720P/1080P；`--duration`秒；参考素材≤1
 video	HappyHorse 1.1	happyhorse_1.1	m2v	`--prompt`?≤2500字；`--ratio`=16:9/9:16/1:1/4:3/3:4/4:5…；`--resolution`=720P/1080P；`--duration`秒；参考素材≤9
 video	HappyHorse 1.1	happyhorse_1.1	t2v	`--prompt`≤2500字；`--ratio`=16:9/9:16/1:1/4:3/3:4/4:5…；`--resolution`=720P/1080P；`--duration`秒
-video	即梦 Seedance 2.0 Fast VIP	seedance_2.0_fast_vip	first_last_frame	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=720p；`--duration`秒；参考素材≤2
-video	即梦 Seedance 2.0 Fast VIP	seedance_2.0_fast_vip	first_last_frame	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=720p；`--duration`秒；参考素材≤1
-video	即梦 Seedance 2.0 Fast VIP	seedance_2.0_fast_vip	m2v	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=720p；`--duration`秒；参考素材≤12
-video	即梦 Seedance 2.0 Fast VIP	seedance_2.0_fast_vip	t2v	`--prompt`≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=720p；`--duration`秒
-video	即梦 Seedance 2.0 mini	seedance_2.0_mini	first_last_frame	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=720p；`--duration`秒；参考素材≤2
-video	即梦 Seedance 2.0 mini	seedance_2.0_mini	first_last_frame	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=720p；`--duration`秒；参考素材≤1
-video	即梦 Seedance 2.0 mini	seedance_2.0_mini	m2v	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=720p；`--duration`秒；参考素材≤12
-video	即梦 Seedance 2.0 mini	seedance_2.0_mini	t2v	`--prompt`≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=720p；`--duration`秒
-video	即梦 Seedance 2.0 VIP	seedance_2.0_vip	first_last_frame	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=720p/1080p/4k；`--duration`秒；参考素材≤2
-video	即梦 Seedance 2.0 VIP	seedance_2.0_vip	first_last_frame	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=720p/1080p/4k；`--duration`秒；参考素材≤1
-video	即梦 Seedance 2.0 VIP	seedance_2.0_vip	m2v	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=720p/1080p/4k；`--duration`秒；参考素材≤12
-video	即梦 Seedance 2.0 VIP	seedance_2.0_vip	t2v	`--prompt`≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=720p/1080p/4k；`--duration`秒
+video	即梦 Seedance 2.0 Fast VIP	seedance_2.0_fast_vip	first_last_frame	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p；`--duration`秒；参考素材≤2
+video	即梦 Seedance 2.0 Fast VIP	seedance_2.0_fast_vip	first_last_frame	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p；`--duration`秒；参考素材≤1
+video	即梦 Seedance 2.0 Fast VIP	seedance_2.0_fast_vip	m2v	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p；`--duration`秒；参考素材≤12
+video	即梦 Seedance 2.0 Fast VIP	seedance_2.0_fast_vip	t2v	`--prompt`≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p；`--duration`秒
+video	即梦 Seedance 2.0 mini	seedance_2.0_mini	first_last_frame	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p；`--duration`秒；参考素材≤2
+video	即梦 Seedance 2.0 mini	seedance_2.0_mini	first_last_frame	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p；`--duration`秒；参考素材≤1
+video	即梦 Seedance 2.0 mini	seedance_2.0_mini	m2v	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p；`--duration`秒；参考素材≤12
+video	即梦 Seedance 2.0 mini	seedance_2.0_mini	t2v	`--prompt`≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p；`--duration`秒
+video	即梦 Seedance 2.0 VIP	seedance_2.0_vip	first_last_frame	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p/1080p/4k；`--duration`秒；参考素材≤2
+video	即梦 Seedance 2.0 VIP	seedance_2.0_vip	first_last_frame	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p/1080p/4k；`--duration`秒；参考素材≤1
+video	即梦 Seedance 2.0 VIP	seedance_2.0_vip	m2v	`--prompt`?≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p/1080p/4k；`--duration`秒；参考素材≤12
+video	即梦 Seedance 2.0 VIP	seedance_2.0_vip	t2v	`--prompt`≤4000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p/1080p/4k；`--duration`秒
 video	即梦 Seedance 2.5	seedance_2.5	first_last_frame	`--prompt`?≤15000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p/1080p/4k；`--duration`秒；参考素材≤2
 video	即梦 Seedance 2.5	seedance_2.5	first_last_frame	`--prompt`?≤15000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p/1080p/4k；`--duration`秒；参考素材≤1
 video	即梦 Seedance 2.5	seedance_2.5	m2v	`--prompt`?≤15000字；`--ratio`=21:9/16:9/4:3/1:1/3:4/9:16；`--resolution`=480p/720p/1080p/4k；`--duration`秒；参考素材≤50
@@ -79,4 +79,6 @@ audio	MiniMax Speech 2.8 HD	minimax_speech_2.8_hd	tts	`--prompt`≤10000字
 audio	MiniMax Speech 2.8 Turbo	minimax_speech_2.8_turbo	tts	`--prompt`≤10000字
 audio	Seed Audio 1.0	seed_audio_v1	tts	`--scenario`=omni-dubbing；`--prompt`≤3000字；参考素材≤3；**会员**
 audio	Seed Audio 1.0	seed_audio_v1	tts	`--scenario`=text-reading；`--prompt`≤3000字；参考素材≤1；**会员**
+audio	Seed Audio 1.5	seed_audio_v1_5	tts	`--scenario`=omni-dubbing；`--prompt`≤10000字；参考素材≤7
+audio	Seed Audio 1.5	seed_audio_v1_5	tts	`--scenario`=text-reading；`--prompt`≤300字
 audio	SeedMusic 1.0 Preview	seed_music_1.0	music	`--prompt`≤4000字；`--duration`秒
